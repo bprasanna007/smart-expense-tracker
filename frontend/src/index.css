@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+body{
+  margin:0;
+  padding:0;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* DARK MODE */
+.dark body{
+  background-color:#0f172a;
+  color:white;
+}
+
+/* FONT SIZES */
+.font-small{
+  font-size:14px;
+}
+
+.font-medium{
+  font-size:16px;
+}
+
+.font-large{
+  font-size:18px;
+}
+
+/* THEME COLORS */
+
+.theme-blue{
+  --primary:#2563eb;
+}
+
+.theme-purple{
+  --primary:#9333ea;
+}
+
+.theme-green{
+  --primary:#16a34a;
+}
+
+.theme-red{
+  --primary:#dc2626;
+}
+
+.theme-orange{
+  --primary:#ea580c;
+}
+
+/* GLOBAL BUTTONS */
+.primary-btn{
+  background:var(--primary);
+  color:white;
+}
